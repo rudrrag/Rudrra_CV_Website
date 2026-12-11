@@ -11,3 +11,22 @@ using HTML, CSS, and JavaScript.
 Features
  - Responsive and dynamic design that works on multiple different devices.
  - Downloadable PDF Version of my CV
+ - Contact Form
+ - Smooth Scrolling and Animations
+
+Programming languages used
+ - HTML 5
+ - CSS3
+ - JavaScript
+ - Hosted on GitHub Pages
+
+Project structure
+
+
+
+
+
+
+
+
+
